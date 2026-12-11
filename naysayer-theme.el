@@ -57,7 +57,7 @@
    ;; Default colors
    ;; *****************************************************************************
 
-   `(default                          ((t (:foreground ,text :background ,background, :weight normal))))
+   `(default                          ((t (:foreground ,text :background ,background :weight normal))))
    `(region                           ((t (:foreground nil :background ,selection))))
    `(cursor                           ((t (:background ,white                        ))))
    `(fringe                           ((t (:background ,background   :foreground ,white))))
