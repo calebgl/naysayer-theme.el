@@ -71,6 +71,7 @@
    `(font-lock-keyword-face           ((t (:foreground ,keywords))))
    `(font-lock-type-face              ((t (:foreground ,punctuation))))
    `(font-lock-constant-face          ((t (:foreground ,constants))))
+   `(font-lock-number-face            ((t (:foreground ,constants))))
    `(font-lock-variable-name-face     ((t (:foreground ,variables))))
    `(font-lock-builtin-face           ((t (:foreground ,builtin))))
    `(font-lock-string-face            ((t (:foreground ,strings))))
