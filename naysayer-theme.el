@@ -33,7 +33,7 @@
       (gutter-fg  "#062329")
       (gutters-active "#062329")
       (builtin      "#ffffff")
-      (selection  "#0000ff")
+      (selection  "#0a525c")
       (text       "#d1b897")
       (comments   "#44b340")
       (punctuation "#8cde94")
