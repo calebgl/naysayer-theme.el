@@ -49,7 +49,8 @@
       (error "#ff0000")
       (warning "#ffaa00")
       (highlight-line "#0b3335")
-      (line-fg "#126367"))
+      (line-fg "#126367")
+      (dim "#0a3943"))
 
   (custom-theme-set-faces
    'naysayer
@@ -80,6 +81,20 @@
    `(font-lock-doc-string-face        ((t (:foreground ,strings))))
    `(font-lock-preprocessor-face      ((t (:foreground ,macros))))
    `(font-lock-warning-face           ((t (:foreground ,warning))))
+
+   ;; Whitespace
+   ;; *****************************************************************************
+   `(whitespace-identation ((t ,(list :background white :foreground white))))
+   `(whitespace-space ((t ,(list :background nil :foreground dim))))
+   `(whitespace-tab ((t ,(list :background nil :foreground nil))))
+   `(whitespace-hspace ((t ,(list :background error :foreground error))))
+   `(whitespace-line ((t ,(list :background nil :foreground nil))))
+   `(whitespace-newline ((t ,(list :background nil :foreground nil))))
+   `(whitespace-trailing ((t ,(list :background naysayer-theme-orange :foreground dim))))
+   `(whitespace-empty ((t ,(list :background naysayer-theme-orange :foreground dim))))
+   `(whitespace-indentation ((t ,(list :background nil :foreground dim))))
+   `(whitespace-space-after-tab ((t ,(list :background naysayer-theme-orange :foreground dim))))
+   `(whitespace-space-before-tab ((t ,(list :background error :foreground dim))))
 
    ;; Plugins
    ;; *****************************************************************************
@@ -151,7 +166,7 @@
     ;; better compatibility with default DOOM mode-line
    `(error ((t (:foreground nil :weight normal))))
    `(doom-modeline-project-dir ((t (:foreground nil :weight bold))))
-   
+
    ;; js2-mode
    `(js2-function-call ((t (:inherit (font-lock-function-name-face)))))
    `(js2-function-param ((t (:foreground ,text))))
