@@ -95,7 +95,7 @@
    `(whitespace-empty ((t ,(list :background naysayer-theme-orange :foreground dim))))
    `(whitespace-indentation ((t ,(list :background nil :foreground dim))))
    `(whitespace-space-after-tab ((t ,(list :background naysayer-theme-orange :foreground dim))))
-   `(whitespace-space-before-tab ((t ,(list :background error :foreground dim))))
+   `(whitespace-space-before-tab ((t ,(list :background naysayer-theme-orange :foreground dim))))
 
    ;; Plugins
    ;; *****************************************************************************
