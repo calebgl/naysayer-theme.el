@@ -87,7 +87,7 @@
    ;; *****************************************************************************
    `(whitespace-identation ((t ,(list :background white :foreground white))))
    `(whitespace-space ((t ,(list :background nil :foreground dim))))
-   `(whitespace-tab ((t ,(list :background nil :foreground nil))))
+   `(whitespace-tab ((t ,(list :background nil :foreground dim))))
    `(whitespace-hspace ((t ,(list :background error :foreground error))))
    `(whitespace-line ((t ,(list :background nil :foreground nil))))
    `(whitespace-newline ((t ,(list :background nil :foreground nil))))
